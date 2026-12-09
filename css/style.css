@@ -1,3 +1,188 @@
-h1 {
-   color: blue;
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+   /* Brand Colors */
+   --color-blue: #17468f;
+   --color-dark-blue: #102b51;
+   --color-gold: #8e744a;
+   --color-khaki: #f2e7bb;
+   --color-white: #ffffff;
+
+   --border-radius: 12px;
+}
+
+/* Global rest */
+*,
+*::before,
+*::after {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body {
+   font-family: 'Inter', sans-serif;
+   font-size: 1.125rem;
+   font-weight: 400;
+   line-height: 1.6;
+}
+
+button,
+input,
+textarea,
+select {
+   font-family: inherit;
+}
+
+/* Global Typography */
+
+h1,
+h2,
+h3,
+h4 {
+   font-weight: 700;
+   line-height: 1.2;
+}
+
+h1,
+h2 {
+   font-size: 3rem;
+}
+
+h3 {
+   font-size: 1.5rem;
+}
+
+h4 {
+   font-size: 1.125rem;
+}
+
+nav a,
+button,
+.btn {
+   font-size: 0.875rem;
+   font-weight: 700;
+}
+
+small {
+   font-size: 0.75rem;
+}
+
+/* Typography Classes */
+.logo-text {
+   font-size: 1.125rem;
+   font-weight: 700;
+}
+
+.eyebrow {
+   font-size: 0.75rem;
+   font-weight: 700;
+   text-transform: uppercase;
+}
+
+.hero-eyebrow {
+   font-size: 1.125rem;
+   font-weight: 700;
+   text-transform: uppercase;
+}
+
+.event-date {
+   font-size: 0.875rem;
+   font-weight: 600;
+}
+
+.event-location {
+   font-size: 0.875rem;
+   font-weight: 400;
+}
+.stat-number {
+   font-size: 3rem;
+   font-weight: 700;
+}
+
+.stat-label {
+   font-size: 1rem;
+   font-weight: 700;
+}
+
+/* Global Layout */
+
+.container {
+   max-width: 1250px;
+   width: calc(100% - 48px);
+   margin: 0 auto;
+}
+
+.btn {
+   display: inline-flex;
+   align-items: center;
+   justify-content: center;
+   min-height: 48px;
+   padding: 12px 24px;
+   border: 1px solid transparent;
+   border-radius: var(--border-radius);
+   text-decoration: none;
+   line-height: 1.4;
+   cursor: pointer;
+   transition:
+      background-color 0.2s ease,
+      color 0.2s ease,
+      border-color 0.2ease;
+}
+
+/* Button Variations */
+.btn-primary {
+   background-color: var(--color-blue);
+   color: var(--color-white);
+}
+
+.btn-gold {
+   background-color: var(--color-gold);
+   color: var(--color-white);
+}
+
+.btn-khaki {
+   background-color: var(--color-khaki);
+   color: var(--color-dark-blue);
+}
+
+.btn-khaki:hover {
+   background-color: #e4d5a0;
+}
+
+.btn-outline {
+   background-color: transparent;
+   border-color: var(--color-blue);
+   color: var(--color-blue);
+}
+
+.btn-outline-light {
+   background-color: transparent;
+   border-color: var(--color-white);
+   color: var(--color-white);
+}
+
+/* Button Hover States */
+
+.btn-primary:hover {
+   background-color: #10356e;
+}
+
+.btn-gold:hover {
+   background-color: #735d3b;
+}
+
+.btn-outline:hover {
+   background-color: var(--color-blue);
+   color: var(--color-white);
+}
+
+.btn-outline-light:hover {
+   background-color: var(--color-white);
+   color: var(--color-blue);
+}
+
+.btn:focus-visible {
+   outline: 2px solid currentColor;
+   outline-offset: 4px;
 }

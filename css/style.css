@@ -114,6 +114,15 @@ small {
    margin: 0 auto;
 }
 
+.horizontal-accent-bar {
+   display: block;
+   background-color: var(--color-gold);
+   border-radius: var(--border-radius);
+   height: 5px;
+   width: 54px;
+   margin-bottom: 16px;
+}
+
 .btn {
    display: inline-flex;
    align-items: center;
@@ -307,6 +316,11 @@ small {
    margin-left: max(24px, calc((100% - 1250px) / 2));
 }
 
+.hero-content .horizontal-accent-bar {
+   background-color: var(--color-khaki);
+   width: 60px;
+}
+
 .hero-eyebrow {
    color: var(--color-khaki);
 }
@@ -371,16 +385,6 @@ small {
 .upcoming-events-section {
    background-color: #faf8f1;
    padding: 80px 0;
-}
-
-.upcoming-events-container span {
-   display: block;
-   background-color: var(--color-gold);
-   border-radius: var(--border-radius);
-   color: var(--color-gold);
-   height: 5px;
-   width: 54px;
-   margin-bottom: 16px;
 }
 
 .upcoming-events-container h2 {

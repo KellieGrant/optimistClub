@@ -88,12 +88,13 @@ small {
 
 .event-date {
    font-size: 0.875rem;
-   font-weight: 600;
+   font-weight: 700;
 }
 
 .event-location {
    font-size: 0.875rem;
    font-weight: 400;
+   color: #64748b;
 }
 .stat-number {
    font-size: 3rem;
@@ -363,4 +364,61 @@ small {
 
 .who-we-are-content p {
    color: var(--color-white);
+}
+
+/* Upcoming Events */
+
+.upcoming-events-section {
+   background-color: #faf8f1;
+   padding: 80px 0;
+}
+
+.upcoming-events-container span {
+   display: block;
+   background-color: var(--color-gold);
+   border-radius: var(--border-radius);
+   color: var(--color-gold);
+   height: 5px;
+   width: 54px;
+   margin-bottom: 16px;
+}
+
+.upcoming-events-container h2 {
+   color: var(--color-dark-blue);
+   margin-bottom: 32px;
+}
+
+.event-cards {
+   display: grid;
+   grid-template-columns: repeat(3, minmax(0, 1fr));
+   gap: 24px;
+}
+
+.event-card {
+   background-color: var(--color-white);
+   border-radius: var(--border-radius);
+   overflow: hidden;
+   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.event-card img {
+   width: 100%;
+   height: 220px;
+   object-fit: cover;
+   object-position: center;
+   display: block;
+}
+
+.event-card-content {
+   padding: 24px;
+   color: var(--color-dark-blue);
+}
+
+.event-card-content h3 {
+   color: black;
+   margin-bottom: 12px;
+}
+
+.event-card-content .event-date {
+   margin-bottom: 4px;
 }

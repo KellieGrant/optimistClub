@@ -419,10 +419,41 @@ small {
 }
 
 .event-card-content h3 {
-   color: black;
+   color: var(--color-dark-blue);
    margin-bottom: 12px;
 }
 
 .event-card-content .event-date {
    margin-bottom: 4px;
+   color: black;
+}
+
+/* Community Impact */
+
+.community-impact-section {
+   background-color: var(--color-dark-blue);
+   padding: 64px 0;
+}
+
+.community-impact-section h2 {
+   color: var(--color-white);
+   margin-bottom: 32px;
+}
+
+.impact-stats {
+   display: grid;
+   grid-template-columns: repeat(4, minmax(0, 1fr));
+   gap: 24px;
+}
+
+.impact-stat {
+   border-top: 2px solid var(--color-gold);
+}
+
+.impact-stat .stat-number {
+   color: var(--color-white);
+}
+
+.impact-stat .stat-label {
+   color: var(--color-khaki);
 }

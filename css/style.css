@@ -457,3 +457,33 @@ small {
 .impact-stat .stat-label {
    color: var(--color-khaki);
 }
+
+/* Get Involved */
+
+.get-involved-section {
+   display: flex;
+   align-items: center;
+   background-color: var(--color-white);
+   padding: 64px 0;
+}
+
+.get-involved-content {
+   display: flex;
+   align-items: center;
+   gap: 48px;
+}
+
+.get-involved-content .information-section {
+   padding-top: 48px;
+}
+
+.get-involved-content .section-buttons {
+   margin-top: 32px;
+}
+
+.headline-section,
+.information-section {
+   color: var(--color-dark-blue);
+   flex: 1;
+   min-width: 0;
+}

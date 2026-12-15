@@ -137,7 +137,7 @@ small {
    transition:
       background-color 0.2s ease,
       color 0.2s ease,
-      border-color 0.2 ease;
+      border-color 0.2s ease;
 }
 
 .section-buttons {
@@ -333,15 +333,6 @@ small {
    padding-top: 10px;
 }
 
-.hero-buttons {
-   display: flex;
-   align-items: center;
-   justify-content: start;
-   gap: 16px;
-   flex-wrap: wrap;
-   padding: 20px 0;
-}
-
 /* Who We Are */
 
 .who-we-are-section {
@@ -486,4 +477,79 @@ small {
    color: var(--color-dark-blue);
    flex: 1;
    min-width: 0;
+}
+
+/* Footer */
+
+.site-footer {
+   background-color: var(--color-dark-blue);
+   color: var(--color-white);
+   padding: 32px 0 24px;
+}
+
+.footer-content {
+   display: grid;
+   grid-template-columns: 1fr 3fr auto;
+   gap: 48px;
+   align-items: start;
+}
+
+.footer-brand-heading {
+   display: flex;
+   align-items: center;
+   gap: 12px;
+}
+
+.footer-brand-heading .vertical-accent {
+   background-color: var(--color-khaki);
+   width: 4px;
+   height: 34px;
+   border-radius: var(--border-radius);
+}
+
+.footer-location {
+   font-size: 0.875rem;
+   margin-top: 8px;
+   color: #cbd5e1;
+}
+
+.footer-navigation {
+   display: flex;
+   flex-direction: column;
+   align-items: flex-start;
+   gap: 16px;
+}
+
+.footer-navigation .nav-links a {
+   color: var(--color-white);
+}
+
+.footer-navigation .nav-links a:hover {
+   color: var(--color-khaki);
+}
+
+.footer-navigation .social-link {
+   color: var(--color-white);
+   transition:
+      color 0.2s ease,
+      transform 0.2s ease;
+}
+
+.footer-navigation .social-link:hover {
+   color: var(--color-khaki);
+   transform: translateY(-1px);
+}
+
+.footer-logo img {
+   height: 64px;
+   width: 64px;
+   background-color: var(--color-dark-blue);
+}
+
+.footer-bottom {
+   border-top: 1px solid var(--color-blue);
+   margin-top: 40px;
+   padding-top: 16px;
+   font-size: 0.875rem;
+   color: #cbd5e1;
 }

@@ -473,16 +473,16 @@ small {
    gap: 48px;
 }
 
-.get-involved-content .information-section {
+.get-involved-content .get-involved-description {
    padding-top: 48px;
 }
 
-.get-involved-content .section-buttons {
+.get-involved-content .get-involved-action {
    margin-top: 32px;
 }
 
-.headline-section,
-.information-section {
+.get-involved-heading,
+.get-involved-description {
    color: var(--color-dark-blue);
    flex: 1;
    min-width: 0;

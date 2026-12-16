@@ -25,7 +25,7 @@
             </a>
 
             <!-- Navigation -->
-            <nav class="main-nav" aria-label="Main navigation">
+            <nav class="main-nav" id="main-nav" aria-label="Main navigation">
                <ul class="nav-links">
                   <li><a href="index.html">Home</a></li>
                   <li><a href="about.html">About Us</a></li>
@@ -56,11 +56,19 @@
                      />
                   </svg>
                </a>
-               <a href="get-involved.html" class="btn btn-khaki"
-                  >Get Involved
-               </a>
+               <a href="donate.html" class="btn btn-khaki">Donate </a>
 
-               <a href="donate.html" class="btn btn-primary"> Donate </a>
+               <a href="get-involved.html" class="btn btn-primary header-join">
+                  Get Involved
+               </a>
+               <button
+                  class="menu-toggle btn btn-primary"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="main-nav"
+               >
+                  Menu
+               </button>
             </div>
          </div>
       </header>
@@ -171,6 +179,8 @@
          <section class="community-impact-section">
             <div class="container commuinty-impact-container">
                <h2>Our Community Impact</h2>
+
+               <!-- TODO: Replace placeholder stats with verified club data before launch -->
                <div class="impact-stats">
                   <div class="impact-stat">
                      <p class="stat-number">60+</p>

@@ -197,6 +197,7 @@ small {
 }
 
 /* Header */
+
 .site-header {
    display: flex;
    background-color: var(--color-white);
@@ -272,7 +273,13 @@ small {
    transform: translateY(-1px);
 }
 
-/* index.html CSS */
+.menu-toggle {
+   display: none;
+}
+
+/* ========================================
+   index.html CSS
+======================================== */
 
 /* Hero */
 .hero-section {
@@ -479,8 +486,9 @@ small {
    min-width: 0;
 }
 
-/* Footer */
-
+/* ========================================
+   Footer CSS
+======================================== */
 .site-footer {
    background-color: var(--color-dark-blue);
    color: var(--color-white);
@@ -552,4 +560,96 @@ small {
    padding-top: 16px;
    font-size: 0.875rem;
    color: #cbd5e1;
+}
+
+/* ========================================
+   Responsive Layout
+======================================== */
+
+/* Small Desktop */
+@media (max-width: 1200px) {
+   .main-nav,
+   .header-actions .social-link,
+   .header-join {
+      display: none;
+   }
+
+   .menu-toggle {
+      display: inline-flex;
+   }
+
+   .header-actions {
+      gap: 8px;
+   }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+   body {
+      font-size: 1rem;
+   }
+
+   h1,
+   h2 {
+      font-size: 2.5rem;
+   }
+
+   .footer-content {
+      grid-template-columns: 1fr;
+      gap: 24px;
+   }
+
+   .footer-navigation .nav-links {
+      flex-wrap: wrap;
+      gap: 12px;
+   }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+   .container {
+      width: calc(100% - 32px);
+   }
+
+   h1,
+   h2 {
+      font-size: 2rem;
+   }
+
+   h3 {
+      font-size: 1.25rem;
+   }
+
+   .site-header {
+      height: 72px;
+   }
+
+   .brand {
+      gap: 8px;
+   }
+
+   .brand img {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+   }
+
+   .brand .accent-line {
+      height: 32px;
+      flex-shrink: 0;
+   }
+
+   .brnad .logo-text {
+      font-size: 0.875rem;
+      line-height: 1.2;
+   }
+
+   .header-actions .btn {
+      padding: 10px 12px;
+      min-height: 44px;
+   }
+
+   .header-actions {
+      flex-shrink: 0;
+   }
 }

@@ -358,6 +358,10 @@ small {
    gap: 48px;
 }
 
+.who-we-are-content h2 {
+   margin-bottom: 12px;
+}
+
 .who-we-are-image,
 .who-we-are-content {
    flex: 1;
@@ -731,6 +735,24 @@ small {
       margin-left: 0;
       padding: 24px;
       background-color: var(--color-dark-blue);
+   }
+
+   /* Who We Are Section */
+
+   .who-we-are-section {
+      min-height: auto;
+      padding: 48px 0;
+   }
+
+   .who-we-are-container {
+      flex-direction: column;
+      gap: 24px;
+   }
+
+   .who-we-are-image,
+   .who-we-are-content {
+      width: 100%;
+   }
 
    .footer-content {
       grid-template-columns: 1fr;
@@ -768,7 +790,7 @@ small {
    }
 
    .hero-image {
-      height: 200px
+      height: 200px;
    }
 
    .hero-content .section-buttons {
@@ -803,6 +825,23 @@ small {
 
    .header-actions {
       flex-shrink: 0;
+   }
+
+   .who-we-are-section {
+      padding: 32px 0;
+   }
+
+   .who-we-are-container {
+      gap: 20px;
+   }
+
+   .who-we-are-image img {
+      height: 200px;
+   }
+
+   .who-we-are-content .section-buttons {
+      flex-direction: column;
+      align-items: stretch;
    }
 }
 

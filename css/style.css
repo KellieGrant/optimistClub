@@ -351,7 +351,6 @@ small {
 .who-we-are-section {
    background-color: var(--color-dark-blue);
    min-height: 540px;
-   padding: 80px 0;
    display: flex;
    align-items: center;
 }
@@ -392,7 +391,6 @@ small {
 
 .upcoming-events-section {
    background-color: #faf8f1;
-   padding: 80px 0;
 }
 
 .upcoming-events-container h2 {
@@ -440,7 +438,6 @@ small {
 
 .community-impact-section {
    background-color: var(--color-dark-blue);
-   padding: 64px 0;
 }
 
 .community-impact-section h2 {
@@ -472,7 +469,6 @@ small {
    display: flex;
    align-items: center;
    background-color: var(--color-white);
-   padding: 64px 0;
 }
 
 .get-involved-content {
@@ -481,11 +477,11 @@ small {
    gap: 48px;
 }
 
-.get-involved-content .get-involved-description {
+.get-involved-description {
    padding-top: 48px;
 }
 
-.get-involved-content .get-involved-action {
+.get-involved-action {
    margin-top: 32px;
 }
 
@@ -724,7 +720,7 @@ small {
    .hero-container {
       flex-direction: column;
       min-height: auto;
-      width: calc(100% -48px);
+      width: calc(100% - 48px);
       padding: 24px 0;
       gap: 16px;
    }
@@ -768,6 +764,33 @@ small {
       gap: 20px;
    }
 
+   /* Community Impact Section */
+
+   .impact-stats {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 32px 24px;
+   }
+
+   /* Get Involved Section */
+   .get-involved-content {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 24px;
+   }
+
+   .get-involved-heading,
+   .get-involved-description {
+      flex: none;
+   }
+
+   .get-involved-description {
+      padding-top: 0;
+   }
+
+   .get-involved-action {
+      margin-top: 24px;
+   }
+
    .footer-content {
       grid-template-columns: 1fr;
       gap: 24px;
@@ -776,13 +799,6 @@ small {
    .footer-navigation .nav-links {
       flex-wrap: wrap;
       gap: 12px;
-   }
-
-   /* Community Impace Section */
-
-   .impact-stats {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 32px 24px;
    }
 }
 
@@ -838,7 +854,7 @@ small {
       flex-shrink: 0;
    }
 
-   .brnad .logo-text {
+   .brand .logo-text {
       font-size: 0.875rem;
       line-height: 1.2;
    }
@@ -858,7 +874,7 @@ small {
       gap: 20px;
    }
 
-   .who-we-are-image img {
+   .who-we-are-image {
       height: 200px;
    }
 
@@ -868,10 +884,6 @@ small {
    }
 
    /* Upcoming Events Section */
-
-   .upcoming-events-section {
-      padding: 32px 0;
-   }
 
    .event-cards {
       grid-template-columns: 1fr;
@@ -898,6 +910,19 @@ small {
 
    .stat-label {
       font-size: 0.875rem;
+   }
+
+   /* Get Involved Section */
+   .get-involved-content {
+      gap: 16px;
+   }
+
+   .get-involved-action {
+      margin-top: 20px;
+   }
+
+   .get-involved-action .btn {
+      width: 100%;
    }
 }
 

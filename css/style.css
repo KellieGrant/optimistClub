@@ -114,6 +114,10 @@ small {
    margin: 0 auto;
 }
 
+.section {
+   padding: 80px 0;
+}
+
 .horizontal-accent-bar {
    display: block;
    background-color: var(--color-gold);
@@ -707,6 +711,10 @@ small {
       font-size: 1rem;
    }
 
+   .section {
+      padding: 48px 0;
+   }
+
    h1,
    h2 {
       font-size: 2.5rem;
@@ -741,7 +749,6 @@ small {
 
    .who-we-are-section {
       min-height: auto;
-      padding: 48px 0;
    }
 
    .who-we-are-container {
@@ -755,10 +762,6 @@ small {
    }
 
    /* Upcoming Events Section */
-
-   .upcoming-events-section {
-      padding: 48px 0;
-   }
 
    .event-cards {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -776,9 +779,6 @@ small {
    }
 
    /* Community Impace Section */
-   .impact-section {
-      padding: 48px 0;
-   }
 
    .impact-stats {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -790,6 +790,10 @@ small {
 @media (max-width: 576px) {
    .container {
       width: calc(100% - 32px);
+   }
+
+   .section {
+      padding: 32px 0;
    }
 
    h1,
@@ -850,10 +854,6 @@ small {
 
    /* Who We Are Section */
 
-   .who-we-are-section {
-      padding: 32px 0;
-   }
-
    .who-we-are-container {
       gap: 20px;
    }
@@ -887,10 +887,6 @@ small {
    }
 
    /* Community Impact Section */
-
-   .impact-section {
-      padding: 32px 0;
-   }
 
    .impact-stats {
       gap: 24px 16px;

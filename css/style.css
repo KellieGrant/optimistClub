@@ -774,6 +774,16 @@ small {
       flex-wrap: wrap;
       gap: 12px;
    }
+
+   /* Community Impace Section */
+   .impact-section {
+      padding: 48px 0;
+   }
+
+   .impact-stats {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 32px 24px;
+   }
 }
 
 /* Mobile */
@@ -874,6 +884,24 @@ small {
 
    .event-card-content {
       padding: 20px;
+   }
+
+   /* Community Impact Section */
+
+   .impact-section {
+      padding: 32px 0;
+   }
+
+   .impact-stats {
+      gap: 24px 16px;
+   }
+
+   .stat-number {
+      font-size: 2.5rem;
+   }
+
+   .stat-label {
+      font-size: 0.875rem;
    }
 }
 

@@ -754,6 +754,17 @@ small {
       width: 100%;
    }
 
+   /* Upcoming Events Section */
+
+   .upcoming-events-section {
+      padding: 48px 0;
+   }
+
+   .event-cards {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+   }
+
    .footer-content {
       grid-template-columns: 1fr;
       gap: 24px;
@@ -827,6 +838,8 @@ small {
       flex-shrink: 0;
    }
 
+   /* Who We Are Section */
+
    .who-we-are-section {
       padding: 32px 0;
    }
@@ -842,6 +855,25 @@ small {
    .who-we-are-content .section-buttons {
       flex-direction: column;
       align-items: stretch;
+   }
+
+   /* Upcoming Events Section */
+
+   .upcoming-events-section {
+      padding: 32px 0;
+   }
+
+   .event-cards {
+      grid-template-columns: 1fr;
+      gap: 16px;
+   }
+
+   .event-card img {
+      height: 200px;
+   }
+
+   .event-card-content {
+      padding: 20px;
    }
 }
 

@@ -10,15 +10,125 @@
 /* ========================================
    1. About Intro Section
 ======================================== */
+.about-intro-section {
+   background-color: var(--color-dark-blue);
+}
+
+.about-intro-container .horizontal-accent-bar {
+   background-color: var(--color-khaki);
+}
+
+.about-intro-container .eyebrow {
+   color: var(--color-khaki);
+}
+
+.about-intro-container h1 {
+   color: var(--color-khaki);
+   max-width: 700px;
+   margin-top: 12px;
+   margin-bottom: 16px;
+}
+
+.about-intro-container p {
+   color: var(--color-white);
+   max-width: 640px;
+}
 
 /* ========================================
    2. History Section
 ======================================== */
+.history-section {
+   background-color: #faf8f1;
+}
 
+.history-container h2 {
+   color: var(--color-dark-blue);
+   margin-bottom: 32px;
+}
+
+.history-content {
+   display: flex;
+   align-items: stretch;
+   gap: 24px;
+}
+
+.history-info {
+   flex: 1;
+   min-width: 0;
+   background-color: var(--color-white);
+   border-radius: var(--border-radius);
+   padding: 24px;
+}
+
+.history-info h3 {
+   color: var(--color-dark-blue);
+   margin-bottom: 16px;
+}
+
+.history-info p + h3 {
+   margin-top: 20px;
+}
+
+.history-content img {
+   flex: 1;
+   min-width: 0;
+   width: 50%;
+   object-fit: cover;
+   object-position: center;
+   border-radius: var(--border-radius);
+}
 /* ========================================
    3. Executive Section
 ======================================== */
+.executive-section {
+   background-color: var(--color-white);
+}
 
+.executive-container h2 {
+   color: var(--color-dark-blue);
+   margin-bottom: 32px;
+}
+
+.executive-cards {
+   display: grid;
+   grid-template-columns: repeat(2, minmax(0, 1fr));
+   gap: 24px;
+}
+
+.executive-card {
+   display: flex;
+   align-items: flex-start;
+   gap: 24px;
+   background-color: #faf8f1;
+   border-radius: var(--border-radius);
+   padding: 24px;
+}
+
+.executive-profile img {
+   display: block;
+   width: 100%;
+   aspect-ratio: 1 / 1;
+   object-fit: cover;
+   object-position: center;
+   border-radius: var(--border-radius);
+   margin-bottom: 16px;
+}
+
+.executive-profile h3 {
+   color: var(--color-dark-blue);
+   margin-bottom: 4px;
+}
+
+.executive-title {
+   color: var(--color-dark-blue);
+   font-size: 0.875rem;
+   font-weight: 600;
+}
+
+.executive-bio {
+   flex: 1;
+   min-width: 0;
+}
 /* ========================================
    4. Responsive Layout
 ======================================== */

@@ -1,0 +1,411 @@
+/* ========================================
+   Table of Contents
+
+   1. Hero
+   2. Who We Are
+   3. Upcoming Events
+   4. Community Impact
+   5. Get Involved
+   6. Responsive Layout
+======================================== */
+
+/* ========================================
+   1. Hero
+======================================== */
+
+.hero-eyebrow {
+   font-size: 1.125rem;
+   font-weight: 700;
+   text-transform: uppercase;
+}
+
+.hero-section {
+   background-color: var(--color-khaki);
+}
+
+.hero-container {
+   display: flex;
+   align-items: center;
+   position: relative;
+   max-width: 1470px;
+   width: 100%;
+   min-height: 600px;
+   overflow: hidden;
+}
+
+.hero-image {
+   position: absolute;
+   top: 0;
+   right: 0;
+   width: 80%;
+   height: 100%;
+}
+
+.hero-image img {
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   object-position: center;
+   display: block;
+}
+
+.hero-content {
+   position: relative;
+   z-index: 1;
+   max-width: 640px;
+   padding: 32px;
+   background-color: rgba(16, 43, 81, 0.8);
+   border-radius: var(--border-radius);
+   color: var(--color-white);
+   margin-left: max(24px, calc((100% - 1250px) / 2));
+}
+
+.hero-content .horizontal-accent-bar {
+   background-color: var(--color-khaki);
+   width: 60px;
+}
+
+.hero-eyebrow {
+   color: var(--color-khaki);
+}
+
+.hero-content h1 {
+   color: var(--color-khaki);
+}
+
+.hero-content p {
+   padding-top: 10px;
+}
+
+/* ========================================
+   2. Who We Are
+======================================== */
+
+.who-we-are-section {
+   background-color: var(--color-dark-blue);
+   min-height: 540px;
+   display: flex;
+   align-items: center;
+}
+
+.who-we-are-container {
+   display: flex;
+   align-items: center;
+   gap: 48px;
+}
+
+.who-we-are-content h2 {
+   margin-bottom: 12px;
+}
+
+.who-we-are-image,
+.who-we-are-content {
+   flex: 1;
+   min-width: 0;
+}
+
+.who-we-are-image {
+   height: 270px;
+   object-fit: cover;
+   object-position: center bottom;
+   border-radius: var(--border-radius);
+}
+
+.who-we-are-content .eyebrow,
+.who-we-are-content h2 {
+   color: var(--color-khaki);
+}
+
+.who-we-are-content p {
+   color: var(--color-white);
+}
+
+/* ========================================
+   3. Upcoming Events
+======================================== */
+
+.event-date {
+   font-size: 0.875rem;
+   font-weight: 700;
+}
+
+.event-location {
+   font-size: 0.875rem;
+   font-weight: 400;
+   color: #64748b;
+}
+
+.upcoming-events-section {
+   background-color: #faf8f1;
+}
+
+.upcoming-events-container h2 {
+   color: var(--color-dark-blue);
+   margin-bottom: 32px;
+}
+
+.event-cards {
+   display: grid;
+   grid-template-columns: repeat(3, minmax(0, 1fr));
+   gap: 24px;
+}
+
+.event-card {
+   background-color: var(--color-white);
+   border-radius: var(--border-radius);
+   overflow: hidden;
+   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.event-card img {
+   width: 100%;
+   height: 220px;
+   object-fit: cover;
+   object-position: center;
+   display: block;
+}
+
+.event-card-content {
+   padding: 24px;
+   color: var(--color-dark-blue);
+}
+
+.event-card-content h3 {
+   color: var(--color-dark-blue);
+   margin-bottom: 12px;
+}
+
+.event-card-content .event-date {
+   margin-bottom: 4px;
+   color: black;
+}
+
+/* ========================================
+   4. Community Impact
+======================================== */
+
+.stat-number {
+   font-size: 3rem;
+   font-weight: 700;
+}
+
+.stat-label {
+   font-size: 1rem;
+   font-weight: 700;
+}
+
+.community-impact-section {
+   background-color: var(--color-dark-blue);
+}
+
+.community-impact-section h2 {
+   color: var(--color-white);
+   margin-bottom: 32px;
+}
+
+.impact-stats {
+   display: grid;
+   grid-template-columns: repeat(4, minmax(0, 1fr));
+   gap: 24px;
+}
+
+.impact-stat {
+   border-top: 2px solid var(--color-gold);
+}
+
+.impact-stat .stat-number {
+   color: var(--color-white);
+}
+
+.impact-stat .stat-label {
+   color: var(--color-khaki);
+}
+
+/* ========================================
+   5. Get Involved
+======================================== */
+
+.get-involved-section {
+   display: flex;
+   align-items: center;
+   background-color: var(--color-white);
+}
+
+.get-involved-content {
+   display: flex;
+   align-items: center;
+   gap: 48px;
+}
+
+.get-involved-description {
+   padding-top: 48px;
+}
+
+.get-involved-action {
+   margin-top: 32px;
+}
+
+.get-involved-heading,
+.get-involved-description {
+   color: var(--color-dark-blue);
+   flex: 1;
+   min-width: 0;
+}
+
+/* ========================================
+   6. Responsive Layout
+======================================== */
+
+/* Tablet */
+@media (max-width: 992px) {
+   /* Hero Section */
+   .hero-container {
+      flex-direction: column;
+      min-height: auto;
+      width: calc(100% - 48px);
+      padding: 24px 0;
+      gap: 16px;
+   }
+
+   .hero-image {
+      position: static;
+      width: 100%;
+      height: 280px;
+      border-radius: var(--border-radius);
+      overflow: hidden;
+   }
+
+   .hero-content {
+      width: 100%;
+      max-width: none;
+      margin-left: 0;
+      padding: 24px;
+      background-color: var(--color-dark-blue);
+   }
+
+   /* Who We Are Section */
+
+   .who-we-are-section {
+      min-height: auto;
+   }
+
+   .who-we-are-container {
+      flex-direction: column;
+      gap: 24px;
+   }
+
+   .who-we-are-image,
+   .who-we-are-content {
+      width: 100%;
+      flex: none;
+   }
+
+   /* Upcoming Events Section */
+
+   .event-cards {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+   }
+
+   /* Community Impact Section */
+
+   .impact-stats {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 32px 24px;
+   }
+
+   /* Get Involved Section */
+   .get-involved-content {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 24px;
+   }
+
+   .get-involved-heading,
+   .get-involved-description {
+      flex: none;
+   }
+
+   .get-involved-description {
+      padding-top: 0;
+   }
+
+   .get-involved-action {
+      margin-top: 24px;
+   }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+   /* Hero Section */
+   .hero-container {
+      width: calc(100% - 32px);
+      padding: 16px 0;
+   }
+
+   .hero-image {
+      height: 200px;
+   }
+
+   .hero-content .section-buttons {
+      flex-direction: column;
+      align-items: stretch;
+   }
+
+   /* Who We Are Section */
+
+   .who-we-are-container {
+      gap: 20px;
+   }
+
+   .who-we-are-image {
+      height: 200px;
+   }
+
+   .who-we-are-content .section-buttons {
+      flex-direction: column;
+      align-items: stretch;
+   }
+
+   /* Upcoming Events Section */
+
+   .event-cards {
+      grid-template-columns: 1fr;
+      gap: 16px;
+   }
+
+   .event-card img {
+      height: 200px;
+   }
+
+   .event-card-content {
+      padding: 20px;
+   }
+
+   /* Community Impact Section */
+
+   .impact-stats {
+      gap: 24px 16px;
+   }
+
+   .stat-number {
+      font-size: 2.5rem;
+   }
+
+   .stat-label {
+      font-size: 0.875rem;
+   }
+
+   /* Get Involved Section */
+   .get-involved-content {
+      gap: 16px;
+   }
+
+   .get-involved-action {
+      margin-top: 20px;
+   }
+
+   .get-involved-action .btn {
+      width: 100%;
+   }
+}

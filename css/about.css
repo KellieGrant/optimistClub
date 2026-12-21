@@ -104,6 +104,11 @@
    padding: 24px;
 }
 
+.executive-profile {
+   flex: 0 0 140px;
+   min-width: 0;
+}
+
 .executive-profile img {
    display: block;
    width: 100%;
@@ -120,7 +125,7 @@
 }
 
 .executive-title {
-   color: var(--color-dark-blue);
+   color: #64748b;
    font-size: 0.875rem;
    font-weight: 600;
 }
@@ -132,3 +137,84 @@
 /* ========================================
    4. Responsive Layout
 ======================================== */
+/* Tablet */
+@media (max-width: 992px) {
+   /* History Section */
+   .history-content {
+      flex-direction: column;
+   }
+
+   .history-info {
+      flex: none;
+      width: 100%;
+   }
+
+   .history-content img {
+      flex: none;
+      object-position: center 10%;
+      width: 100%;
+      height: 300px;
+   }
+
+   /* Executive Section */
+
+   .executive-cards {
+      grid-template-columns: 1fr;
+   }
+}
+
+/* ipad Mini */
+@media (max-width: 768px) {
+   .history-content img {
+      object-position: center 10%;
+   }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+   /* History Section */
+   .history-container h2 {
+      margin-bottom: 24px;
+   }
+
+   .history-content {
+      gap: 16px;
+   }
+
+   .history-info {
+      padding: 20px;
+   }
+
+   .history-content img {
+      height: 200px;
+   }
+
+   /*  Executive Section */
+
+   .executive-container h2 {
+      margin-bottom: 24px;
+   }
+
+   .executive-cards {
+      gap: 16px;
+   }
+
+   .executive-card {
+      flex-direction: column;
+      gap: 16px;
+      padding: 20px;
+   }
+
+   .executive-profile {
+      flex: none;
+      width: 100%;
+   }
+
+   .executive-profile img {
+      max-width: 180px;
+   }
+
+   .executive-bio {
+      width: 100%;
+   }
+}

@@ -163,13 +163,6 @@
    }
 }
 
-/* ipad Mini */
-@media (max-width: 768px) {
-   .history-content img {
-      object-position: center 10%;
-   }
-}
-
 /* Mobile */
 @media (max-width: 576px) {
    /* History Section */

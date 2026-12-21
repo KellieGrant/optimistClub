@@ -1,0 +1,125 @@
+/* ========================================
+   Table of Contents
+
+   1. Fundraisers Intro Section
+   2. Fundraiser Events Section
+   3. Next Event Section
+   4. Responsive Layout
+======================================== */
+
+/* ========================================
+   1. Fundraisers Intro Section
+======================================== */
+
+.fundraisers-intro-section {
+   background-color: var(--color-dark-blue);
+}
+
+.fundraisers-intro-container .horizontal-accent-bar {
+   background-color: var(--color-khaki);
+}
+
+.fundraisers-intro-container .eyebrow {
+   color: var(--color-khaki);
+}
+
+.fundraisers-intro-container h1 {
+   color: var(--color-khaki);
+   max-width: 900px;
+   margin-top: 12px;
+   margin-bottom: 16px;
+}
+
+.fundraisers-intro-container p {
+   color: var(--color-white);
+   max-width: 640px;
+}
+/* ========================================
+   2. Fundraiser Events Section
+======================================== */
+
+.fundraisers-events-section {
+   background-color: #faf8f1;
+}
+
+.fundraiser-events-container h2 {
+   color: var(--color-dark-blue);
+   margin-bottom: 32px;
+}
+
+.fundraiser-cards {
+   display: grid;
+   grid-template-columns: repeat(3, minmax(0, 1fr));
+   gap: 24px;
+}
+
+.fundraiser-card {
+   background-color: var(--color-white);
+   border-radius: var(--border-radius);
+   padding: 20px;
+}
+
+.fundraiser-card-image {
+   display: block;
+   width: 100%;
+   aspect-ratio: 2 / 1;
+   object-fit: cover;
+   object-position: center;
+   border-radius: var(--border-radius);
+}
+
+.fundraiser-card-content {
+   margin-top: 16px;
+}
+
+.fundraiser-card-content h3 {
+   color: var(--color-dark-blue);
+}
+
+/* ========================================
+   3. Next Event Section
+======================================== */
+
+.next-event-section {
+   background-color: var(--color-white);
+}
+
+.next-event-container h2 {
+   color: var(--color-dark-blue);
+   margin-bottom: 24px;
+}
+
+/* ========================================
+   4. Responsive Layout
+======================================== */
+/* Tablet */
+@media (max-width: 992px) {
+   .fundraiser-cards {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+   }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+   .fundraiser-events-container h2 {
+      margin-bottom: 24px;
+   }
+
+   .fundraiser-cards {
+      grid-template-columns: 1fr;
+      gap: 16px;
+   }
+
+   .fundraiser-card {
+      padding: 16px;
+   }
+
+   .fundraiser-card-content {
+      margin-top: 12px;
+   }
+
+   .next-event-container .btn {
+      width: 100%;
+   }
+}

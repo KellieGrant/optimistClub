@@ -1,0 +1,111 @@
+/* ========================================
+   Table of Contents
+
+   1. Donate Intro Section
+   2. Donation Section
+   3. Responsive Styles
+======================================== */
+
+/* ========================================
+   1. Donate Intro Section
+======================================== */
+
+.donate-intro-section {
+   background-color: var(--color-dark-blue);
+}
+
+.donate-intro-container .horizontal-accent-bar {
+   background-color: var(--color-khaki);
+}
+
+.donate-intro-container .eyebrow {
+   color: var(--color-khaki);
+}
+
+.donate-intro-container h1 {
+   color: var(--color-khaki);
+   max-width: 900px;
+   margin-top: 12px;
+   margin-bottom: 16px;
+}
+
+.donate-intro-container p {
+   color: var(--color-white);
+   max-width: 640px;
+}
+
+/* ========================================
+   2. Donation Section
+======================================== */
+
+.donation-section {
+   background-color: #faf8f1;
+}
+
+.donation-container {
+   color: var(--color-dark-blue);
+   margin-bottom: 32px;
+}
+
+.donation-container h2 {
+   color: var(--color-dark-blue);
+   margin-bottom: 32px;
+}
+
+.donation-content {
+   display: grid;
+   grid-template-columns: repeat(2, minmax(0, 1fr));
+   gap: 24px;
+   align-items: start;
+}
+
+.donation-info {
+   background-color: var(--color-white);
+   margin-top: 24px;
+   border-radius: var(--border-radius);
+   padding: 24px;
+   margin: 0;
+}
+
+.donation-info h3 {
+   color: var(--color-dark-blue);
+   margin-bottom: 16px;
+}
+
+.donation-info .btn {
+   margin-top: 24px;
+}
+
+.donation-image {
+   display: block;
+   width: 100%;
+   aspect-ratio: 16 / 9;
+   object-fit: cover;
+   object-position: center;
+   border-radius: var(--border-radius);
+}
+
+/* ========================================
+   3. Responsive Layout
+======================================== */
+/* Tablet */
+@media (max-width: 992px) {
+   .donation-content {
+      grid-template-columns: 1fr;
+   }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+   .donation-container h2 {
+      margin-bottom: 24px;
+   }
+
+   .donation-content {
+      gap: 16px;
+   }
+
+   .donation-info {
+      padding: 20px;
+   }
+}

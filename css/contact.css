@@ -1,0 +1,143 @@
+/* ========================================
+   Table of Contents
+
+   1. Contact Us Intro Section
+   2. Contact From Section
+   3. Responsive Layout
+======================================== */
+
+/* ========================================
+   1. Contact Us Intro Section
+======================================== */
+
+.contact-intro-section {
+   background-color: var(--color-dark-blue);
+}
+
+.contact-intro-container .horizontal-accent-bar {
+   background-color: var(--color-khaki);
+}
+
+.contact-intro-container .eyebrow {
+   color: var(--color-khaki);
+}
+
+.contact-intro-container h1 {
+   color: var(--color-khaki);
+   max-width: 800px;
+   margin-top: 12px;
+   margin-bottom: 16px;
+}
+
+.contact-intro-container p {
+   color: var(--color-white);
+   max-width: 640px;
+}
+
+/* ========================================
+   2. Contact Form Section
+======================================== */
+.contact-us-section {
+   background-color: #faf8f1;
+}
+
+.contact-us-container h2 {
+   color: var(--color-dark-blue);
+   margin-bottom: 32px;
+}
+
+.contact-content {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   gap: 24px;
+   align-items: start;
+}
+
+/* ========================================
+   3. Contact Form
+======================================== */
+.contact-form {
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+   background-color: var(--color-white);
+   border-radius: var(--border-radius);
+   padding: 24px;
+}
+
+.form-group {
+   display: flex;
+   flex-direction: column;
+   gap: 8px;
+}
+
+.form-group label {
+   color: var(--color-dark-blue);
+   font-size: 0.875rem;
+   font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+   width: 100%;
+   padding: 12px;
+   border: 1px solid #d1d5db;
+   border-radius: 8px;
+   font-size: 1rem;
+}
+
+.form-group textarea {
+   min-height: 120px;
+   resize: vertical;
+}
+
+.form-group input:focus,
+.form-group input:focus {
+   outline: spx solid var(--color-blue);
+   outline-offset: 2px;
+}
+
+.contact-form .btn {
+   align-self: flex-start;
+}
+
+/* ========================================
+   4. Contact Information
+======================================== */
+
+.contact-info {
+   background-color: var(--color-white);
+   border-radius: var(--border-radius);
+   padding: 24px;
+}
+
+.contact-info h3 {
+   color: var(--color-dark-blue);
+   margin-bottom: 8px;
+}
+
+.contact-info p + h3 {
+   margin-top: 24px;
+}
+
+.contact-info a {
+   color: var(--color-blue);
+   overflow-wrap: anywhere;
+   text-decoration: none;
+}
+
+.contact-info a:hover,
+.contact-info a:focus-visible {
+   text-decoration: underline;
+}
+
+/* ========================================
+   4. Responsive Layout
+======================================== */
+/* Tablet */
+@media (max-width: 992px) {
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+}

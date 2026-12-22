@@ -3,12 +3,13 @@
    <head>
       <meta charset="UTF-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Optimist Club</title>
+      <title>Contact Us | Arnprior Optimist Club</title>
       <meta
          name="description"
          content="description of this website will go here"
       />
       <link rel="stylesheet" href="/css/style.css" />
+      <link rel="stylesheet" href="/css/contact.css" />
    </head>
    <body>
       <!-- NavBar -->
@@ -16,7 +17,7 @@
       <header class="site-header">
          <div class="container header-container">
             <!-- Logo and Club Name -->
-            <a href="index.html" class="brand">
+            <a href="/index.html" class="brand">
                <img src="/assets/images/logos/arnprior-logo.png" alt="" />
 
                <span class="accent-line" aria-hidden="true"></span>
@@ -95,7 +96,108 @@
          </div>
       </header>
 
-      <main></main>
+      <main>
+         <!-- Contact Us Intro Section-->
+
+         <section class="section contact-intro-section">
+            <div class="container contact-intro-container">
+               <span class="horizontal-accent-bar" aria-hidden="true"></span>
+               <span class="eyebrow">Contact Us</span>
+               <h1>Contact the Arnprior Optimist Club</h1>
+               <p>
+                  Have a question about volunteering, membership, an upcoming
+                  event, or supporting the club? We'd love to hear from you.
+               </p>
+            </div>
+         </section>
+
+         <!-- Contact Us Form Section -->
+         <section class="section contact-us-section">
+            <div class="container contact-us-container">
+               <span class="horizontal-accent-bar" aria-hidden="true"></span>
+               <h2>We'd Love to Hear From You</h2>
+               <div class="contact-content">
+                  <form class="contact-form">
+                     <div class="form-group">
+                        <label for="name">Name</label>
+                        <input
+                           type="text"
+                           id="name"
+                           name="name"
+                           placeholder="Your Name"
+                           autocomplete="name"
+                           required
+                        />
+                     </div>
+
+                     <div class="form-group">
+                        <label for="email">Email</label>
+                        <input
+                           type="email"
+                           id="email"
+                           name="email"
+                           placeholder="joe@email.com"
+                           autocomplete="email"
+                           required
+                        />
+                     </div>
+
+                     <div class="form-group">
+                        <label for="phone">Phone (optional)</label>
+                        <input
+                           type="tel"
+                           id="phone"
+                           name="phone"
+                           placeholder="123-456-7890"
+                           autocomplete="tel"
+                        />
+                     </div>
+
+                     <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input
+                           type="text"
+                           id="subject"
+                           name="subject"
+                           placeholder="What are you contacting us about?"
+                           required
+                        />
+                     </div>
+
+                     <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea
+                           id="message"
+                           name="message"
+                           placeholder="Write your message"
+                           rows="6"
+                           required
+                        ></textarea>
+                     </div>
+
+                     <button class="btn btn-primary" type="submit">
+                        Send Message
+                     </button>
+                  </form>
+                  <div class="contact-info">
+                     <h3>Email Us</h3>
+                     <p>
+                        <a href="mailto:arnprior.optimist.club@gmail.com"
+                           >arnprior.optimist.club@gmail.com</a
+                        >
+                     </p>
+                     <h3>Mailing Address</h3>
+                     <p>P.O. Box 161, Arnprior, Ontario K7S 3H4</p>
+                     <h3>Club Meetings</h3>
+                     <p>
+                        Meetings are held on the first and third Wednesday of
+                        each month at 7:00 PM at the Arnprior Masonic Lodge.
+                     </p>
+                  </div>
+               </div>
+            </div>
+         </section>
+      </main>
 
       <!-- Footer -->
       <footer class="site-footer">
@@ -110,7 +212,7 @@
                </div>
                <div class="footer-navigation">
                   <ul class="nav-links">
-                     <li><a href="index.html">Home</a></li>
+                     <li><a href="/index.html">Home</a></li>
                      <li><a href="about.html">About Us</a></li>
                      <li><a href="fundraisers.html">Fundraisers</a></li>
                      <li><a href="events.html">Events</a></li>

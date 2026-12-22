@@ -1,0 +1,166 @@
+/* ========================================
+   TABLE OF CONTENTS
+
+   01. Get Involved Intro Section
+   02. Involvement Cards
+   03. Membership Section
+   04. Membership Form
+   05. Responsive Styles
+======================================== */
+
+/* ========================================
+   01. Get Involved Intro Section
+======================================== */
+
+.involved-intro-section {
+   background-color: var(--color-dark-blue);
+}
+
+.involved-intro-container .horizontal-accent-bar {
+   background-color: var(--color-khaki);
+}
+
+.involved-intro-container .eyebrow {
+   color: var(--color-khaki);
+}
+
+.involved-intro-container h1 {
+   color: var(--color-khaki);
+   margin-top: 12px;
+   margin-bottom: 16px;
+}
+
+.involved-intro-container p {
+   color: var(--color-white);
+   max-width: 640px;
+}
+
+.involved-intro-container p + p {
+   margin-top: 16px;
+}
+
+/* ========================================
+   02. Involvement Cards
+======================================== */
+
+.involvement-section {
+   background-color: #faf8f1;
+}
+
+.involvement-container h2 {
+   color: var(--color-dark-blue);
+   margin-bottom: 32px;
+}
+
+.involvement-cards {
+   display: grid;
+   grid-template-columns: repeat(3, minmax(0, 1fr));
+   gap: 24px;
+}
+
+.involvement-card {
+   background-color: var(--color-white);
+   border-radius: var(--border-radius);
+   padding: 20px;
+}
+
+.involvement-card img {
+   display: block;
+   width: 100%;
+   aspect-ratio: 2 / 1;
+   object-fit: cover;
+   object-position: center 15%;
+   border-radius: var(--border-radius);
+}
+
+.involvement-card h3 {
+   color: var(--color-dark-blue);
+   margin-top: 16px;
+   margin-bottom: 8px;
+}
+
+/* ========================================
+   03. Membership Section
+======================================== */
+
+.membership-section {
+   background-color: var(--color-white);
+}
+
+.membership-content {
+   display: grid;
+   grid-template-columns: repeat(2, minmax(0, 1fr));
+   gap: 48px;
+   align-items: start;
+}
+
+.membership-info h2 {
+   color: var(--color-dark-blue);
+   margin-bottom: 16px;
+}
+
+.membership-info p + p {
+   margin-top: 16px;
+}
+
+.membership-info h3 {
+   color: var(--color-dark-blue);
+   margin-top: 24px;
+}
+
+/* ========================================
+   04. Membership Form
+======================================== */
+
+.membership-form {
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+   background-color: #faf8f1;
+   border-radius: var(--border-radius);
+   padding: 24px;
+}
+
+.membership-form h3 {
+   color: var(--color-dark-blue);
+}
+
+.membership-form input,
+.membership-form textarea {
+   background-color: var(--color-white);
+}
+
+.membership-form .btn {
+   align-self: flex-start;
+}
+
+/* ========================================
+   05. Responsive Styles
+======================================== */
+
+@media (max-width: 992px) {
+   .involvement-cards {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+   }
+
+   .membership-content {
+      grid-template-columns: 1fr;
+      gap: 24px;
+   }
+}
+
+@media (max-width: 576px) {
+   .involvement-container h2 {
+      margin-bottom: 24px;
+   }
+
+   .involvement-cards {
+      grid-template-columns: 1fr;
+      gap: 16px;
+   }
+
+   .membership-form {
+      padding: 20px;
+   }
+}

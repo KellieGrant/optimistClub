@@ -2,8 +2,10 @@
    Table of Contents
 
    1. Contact Us Intro Section
-   2. Contact From Section
-   3. Responsive Layout
+   2. Contact Form Section
+   3. Contact Form
+   4. Contact Info
+   5. Responsive Layout
 ======================================== */
 
 /* ========================================
@@ -132,12 +134,27 @@
 }
 
 /* ========================================
-   4. Responsive Layout
+   5. Responsive Layout
 ======================================== */
 /* Tablet */
 @media (max-width: 992px) {
+   .contact-content {
+      grid-template-columns: 1fr;
+   }
 }
 
 /* Mobile */
 @media (max-width: 576px) {
+   .contact-us-container h2 {
+      margin-bottom: 24px;
+   }
+
+   .contact-content {
+      gap: 16px;
+   }
+
+   .contact-form,
+   .contact-info {
+      padding: 20px;
+   }
 }

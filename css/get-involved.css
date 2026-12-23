@@ -108,10 +108,45 @@
    margin-top: 24px;
 }
 
+.membership-info .btn {
+   margin-top: 24px;
+}
+
+.membership-benefits {
+   background-color: #faf8f1;
+   border-radius: var(--border-radius);
+   padding: 24px;
+}
+
+.membership-benefits h3 {
+   color: var(--color-dark-blue);
+   margin-bottom: 20px;
+}
+
+.membership-benefits ul {
+   list-style: none;
+   display: flex;
+   flex-direction: column;
+   gap: 16px;
+}
+
+.membership-benefits li {
+   display: flex;
+   align-items: baseline;
+   gap: 12px;
+}
+
+.membership-benefits li::before {
+   content: '✓';
+   color: var(--color-gold);
+   font-weight: 700;
+   flex-shrink: 0;
+}
+
 /* ========================================
    04. Membership Form
 ======================================== */
-
+/*
 .membership-form {
    display: flex;
    flex-direction: column;
@@ -133,6 +168,8 @@
 .membership-form .btn {
    align-self: flex-start;
 }
+
+*/
 
 /* ========================================
    05. Responsive Styles
@@ -160,7 +197,13 @@
       gap: 16px;
    }
 
+   .membership-benefits {
+      padding: 20px;
+   }
+
+   /*
    .membership-form {
       padding: 20px;
    }
+      */
 }

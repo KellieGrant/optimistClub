@@ -160,7 +160,7 @@
                <span class="horizontal-accent-bar" aria-hidden="true"></span>
                <h2>Upcoming Events</h2>
                <div class="event-cards">
-                  <article class="event-card">
+                  <article class="event-card" hidden>
                      <img
                         src="/assets/images/optomist Facebook/hockey-float.jpg"
                         alt="Arnprior optimist float for winter carnival"
@@ -171,7 +171,7 @@
                         <p class="event-location">Location to be confirmed</p>
                      </div>
                   </article>
-                  <article class="event-card">
+                  <article class="event-card" hidden>
                      <img
                         src="/assets/images/optomist Facebook/xmas-parade.jpg"
                         alt="Arnprior Optimist christmas parade float"
@@ -182,7 +182,7 @@
                         <p class="event-location">Location to be confirmed</p>
                      </div>
                   </article>
-                  <article class="event-card">
+                  <article class="event-card" hidden>
                      <img
                         src="/assets/images/optomist Facebook/xmasTreeSale.jpg"
                         alt="Arnprior Optimist Christmas tree sale"
@@ -194,6 +194,9 @@
                      </div>
                   </article>
                </div>
+               <p class="no-events-message" role="status">
+                  Loading upcoming events...
+               </p>
             </div>
          </section>
 
@@ -307,6 +310,8 @@
          </div>
       </footer>
 
-      <script src="js/main.js"></script>
+      <script src="/js/main.js"></script>
+      <script src="/js/events-config.js"></script>
+      <script src="/js/events.js"></script>
    </body>
 </html>

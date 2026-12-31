@@ -1,17 +1,33 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-CA">
    <head>
       <meta charset="UTF-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <title>Get Involved | Arnprior Optimist Club</title>
       <meta
          name="description"
-         content="description of this website will go here"
+         content="Volunteer at an event, become a sponsor or join the Arnprior Optimist Club. Find ways to give your time and support local children and families."
       />
+      <meta property="og:type" content="website" />
+      <meta property="og:locale" content="en_CA" />
+      <meta property="og:site_name" content="Arnprior Optimist Club" />
+      <meta property="og:title" content="Get Involved | Arnprior Optimist Club" />
+      <meta
+         property="og:description"
+         content="Volunteer at an event, become a sponsor or join the Arnprior Optimist Club. Find ways to give your time and support local children and families."
+      />
+      <meta name="twitter:card" content="summary" />
+      <meta name="twitter:title" content="Get Involved | Arnprior Optimist Club" />
+      <meta
+         name="twitter:description"
+         content="Volunteer at an event, become a sponsor or join the Arnprior Optimist Club. Find ways to give your time and support local children and families."
+      />
+      <link rel="icon" type="image/png" href="/assets/images/logos/arnprior-logo.png" />
       <link rel="stylesheet" href="/css/style.css" />
       <link rel="stylesheet" href="/css/get-involved.css" />
    </head>
    <body>
+      <a class="skip-link" href="#main-content">Skip to main content</a>
       <!-- NavBar -->
 
       <header class="site-header">
@@ -39,7 +55,7 @@
                   <li><a href="/pages/contact.html">Contact</a></li>
 
                   <li class="mobile-only">
-                     <a href="get-involved.html">Get Involved</a>
+                     <a href="get-involved.html" aria-current="page">Get Involved</a>
                   </li>
 
                   <li class="mobile-only">
@@ -76,7 +92,7 @@
                </a>
                <a href="donate.html" class="btn btn-khaki">Donate </a>
 
-               <a href="get-involved.html" class="btn btn-primary header-join">
+               <a href="get-involved.html" aria-current="page" class="btn btn-primary header-join">
                   Get Involved
                </a>
                <button
@@ -96,7 +112,7 @@
          </div>
       </header>
 
-      <main>
+      <main id="main-content" tabindex="-1">
          <!-- Get Involved Intro Section -->
          <section class="section involved-intro-section">
             <div class="container involved-intro-container">
@@ -137,7 +153,7 @@
                      <h3>Support Our Events</h3>
                      <p>
                         Join us at fundraisers and family-friendly events in
-                        Arnprior
+                        Arnprior.
                      </p>
                   </article>
 
@@ -226,7 +242,7 @@
                      </div>
 
                      <div class="form-group">
-                        <label for="email">Email Address</label>
+                        <label for="email">Email Address (required)</label>
                         <input
                            type="email"
                            id="email"
@@ -303,11 +319,11 @@
                <div class="footer-brand">
                   <div class="footer-brand-heading">
                      <span class="vertical-accent" aria-hidden="true"></span>
-                     <h4 class="logo-text">Arnprior <br />Optimist Club</h4>
+                     <p class="logo-text">Arnprior <br />Optimist Club</p>
                   </div>
                   <p class="footer-location">Arnprior, Ontario</p>
                </div>
-               <div class="footer-navigation">
+               <div class="footer-navigation" role="navigation" aria-label="Footer">
                   <ul class="nav-links">
                      <li><a href="/index.html">Home</a></li>
                      <li><a href="/pages/about.html">About Us</a></li>
@@ -318,7 +334,7 @@
                      <li><a href="/pages/contact.html">Contact</a></li>
                      <li><a href="/pages/donate.html">Donate</a></li>
                      <li>
-                        <a href="/pages/get-involved.html">Get Involved</a>
+                        <a href="/pages/get-involved.html" aria-current="page">Get Involved</a>
                      </li>
                   </ul>
                   <a

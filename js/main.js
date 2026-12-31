@@ -4,6 +4,7 @@ const menuToggle = document.querySelector('.menu-toggle');
 const mainNav = document.querySelector('.main-nav');
 
 function setMenuOpen(isOpen) {
+   mainNav.inert = mobileBreakpoint.matches && !isOpen;
    mainNav.classList.toggle('is-open', isOpen);
 
    menuToggle.setAttribute('aria-expanded', isOpen);
@@ -35,8 +36,29 @@ document.addEventListener('click', event => {
 
 const mobileBreakpoint = window.matchMedia('(max-width: 1200px)');
 
-mobileBreakpoint.addEventListener('change', event => {
-   if (!event.matches) {
+// Keep the menu links next in the keyboard order after the mobile toggle.
+const actions = menuToggle.parentElement;
+
+function syncNavigation() {
+   const active = document.activeElement;
+   setMenuOpen(false);
+   if (mobileBreakpoint.matches) {
+      actions.after(mainNav);
+      if (mainNav.contains(active)) menuToggle.focus();
+   } else {
+      actions.before(mainNav);
+      if (active === menuToggle || mainNav.contains(active)) {
+         mainNav.querySelector('a').focus();
+      }
+   }
+}
+
+mobileBreakpoint.addEventListener('change', syncNavigation);
+syncNavigation();
+
+document.addEventListener('focusin', event => {
+   if (mainNav.classList.contains('is-open') &&
+       !mainNav.contains(event.target) && event.target !== menuToggle) {
       setMenuOpen(false);
    }
 });

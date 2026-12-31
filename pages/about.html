@@ -1,23 +1,39 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-CA">
    <head>
       <meta charset="UTF-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Optimist Club</title>
+      <title>About Us | Arnprior Optimist Club</title>
       <meta
          name="description"
-         content="description of this website will go here"
+         content="Meet the Arnprior Optimist Club executive and learn how local volunteers have supported children and youth in Arnprior and the surrounding area since 1961."
       />
+      <meta property="og:type" content="website" />
+      <meta property="og:locale" content="en_CA" />
+      <meta property="og:site_name" content="Arnprior Optimist Club" />
+      <meta property="og:title" content="About Us | Arnprior Optimist Club" />
+      <meta
+         property="og:description"
+         content="Meet the Arnprior Optimist Club executive and learn how local volunteers have supported children and youth in Arnprior and the surrounding area since 1961."
+      />
+      <meta name="twitter:card" content="summary" />
+      <meta name="twitter:title" content="About Us | Arnprior Optimist Club" />
+      <meta
+         name="twitter:description"
+         content="Meet the Arnprior Optimist Club executive and learn how local volunteers have supported children and youth in Arnprior and the surrounding area since 1961."
+      />
+      <link rel="icon" type="image/png" href="/assets/images/logos/arnprior-logo.png" />
       <link rel="stylesheet" href="../css/style.css" />
       <link rel="stylesheet" href="../css/about.css" />
    </head>
    <body>
+      <a class="skip-link" href="#main-content">Skip to main content</a>
       <!-- NavBar -->
 
       <header class="site-header">
          <div class="container header-container">
             <!-- Logo and Club Name -->
-            <a href="index.html" class="brand">
+            <a href="/index.html" class="brand">
                <img src="/assets/images/logos/arnprior-logo.png" alt="" />
 
                <span class="accent-line" aria-hidden="true"></span>
@@ -33,7 +49,7 @@
                </div>
                <ul class="nav-links">
                   <li><a href="/index.html">Home</a></li>
-                  <li><a href="/pages/about.html">About Us</a></li>
+                  <li><a href="/pages/about.html" aria-current="page">About Us</a></li>
                   <li><a href="/pages/fundraisers.html">Fundraisers</a></li>
                   <li><a href="/pages/events.html">Events</a></li>
                   <li><a href="/pages/contact.html">Contact</a></li>
@@ -96,17 +112,17 @@
          </div>
       </header>
 
-      <main>
+      <main id="main-content" tabindex="-1">
          <!-- Intro Section -->
 
          <section class="section about-intro-section">
             <div class="container about-intro-container">
                <span class="horizontal-accent-bar" aria-hidden="true"></span>
                <span class="eyebrow">About Us</span>
-               <h1>A Community Built on Optimism.</h2>
+               <h1>A Community Built on Optimism.</h1>
                <p>
                   The Arnprior Optimist Club is a volunteer-run community
-                  service organization committed to supporting Children, youth,
+                  service organization committed to supporting children, youth,
                   and families in Arnprior and the surrounding area.
                </p>
             </div>
@@ -117,7 +133,7 @@
          <section class="section history-section">
             <div class="container history-container">
                <span class="horizontal-accent-bar" aria-hidden="true"></span>
-               <h2>Rooted in Arnprior since 1961</h3>
+               <h2>Rooted in Arnprior since 1961</h2>
                <div class="history-content">
                   <div class="history-info">
                      <h3>Our History</h3>
@@ -197,14 +213,14 @@
                <div class="footer-brand">
                   <div class="footer-brand-heading">
                      <span class="vertical-accent" aria-hidden="true"></span>
-                     <h4 class="logo-text">Arnprior <br />Optimist Club</h4>
+                     <p class="logo-text">Arnprior <br />Optimist Club</p>
                   </div>
                   <p class="footer-location">Arnprior, Ontario</p>
                </div>
-               <div class="footer-navigation">
+               <div class="footer-navigation" role="navigation" aria-label="Footer">
                   <ul class="nav-links">
                      <li><a href="/index.html">Home</a></li>
-                     <li><a href="/pages/about.html">About Us</a></li>
+                     <li><a href="/pages/about.html" aria-current="page">About Us</a></li>
                      <li>
                         <a href="/pages/fundraisers.html">Our Fundraisers</a>
                      </li>

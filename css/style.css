@@ -198,8 +198,9 @@ small {
    color: var(--color-blue);
 }
 
-.btn:focus-visible {
-   outline: 2px solid currentColor;
+:focus-visible {
+   box-shadow: 0 0 0 4px white;
+   outline: 3px solid var(--color-dark-blue);
    outline-offset: 4px;
 }
 
@@ -390,7 +391,7 @@ small {
 .form-group textarea {
    width: 100%;
    padding: 12px;
-   border: 1px solid #d1d5db;
+   border: 1px solid #68778a;
    border-radius: 8px;
    font-size: 1rem;
 }
@@ -528,6 +529,7 @@ small {
    }
 
    .main-nav.is-open {
+      transition-property: transform, opacity;
       opacity: 1;
       visibility: visible;
       transform: translateY(0);
@@ -703,8 +705,44 @@ small {
 ======================================== */
 
 @media (prefers-reduced-motion: reduce) {
-   .hamburger span,
+   *,
+   *::before,
+   *::after {
+      transition: none !important;
+   }
+}
+
+.skip-link {
+   position: absolute;
+   z-index: 100;
+   top: 8px;
+   left: 8px;
+   transform: translateY(-150%);
+   padding: 12px 16px;
+   background: white;
+   color: var(--color-dark-blue);
+}
+
+.skip-link:focus {
+   transform: none;
+}
+
+main:focus {
+   outline: none;
+   box-shadow: none;
+}
+
+.footer-brand-heading .logo-text {
+   line-height: 1.2;
+}
+
+[hidden] {
+   display: none !important;
+}
+
+@media (max-width: 1200px) {
    .main-nav {
-      transition: none;
+      max-height: 75dvh;
+      overflow-y: auto;
    }
 }

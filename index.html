@@ -1,17 +1,49 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-CA">
    <head>
       <meta charset="UTF-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Optimist Club</title>
+      <title>Community Events and Youth Support | Arnprior Optimist Club</title>
       <meta
          name="description"
-         content="description of this website will go here"
+         content="The Arnprior Optimist Club brings volunteers together to support children and families in Arnprior, Ontario. Explore local events and ways to help."
       />
+      <meta property="og:type" content="website" />
+      <meta property="og:locale" content="en_CA" />
+      <meta property="og:site_name" content="Arnprior Optimist Club" />
+      <meta property="og:title" content="Community Events and Youth Support | Arnprior Optimist Club" />
+      <meta
+         property="og:description"
+         content="The Arnprior Optimist Club brings volunteers together to support children and families in Arnprior, Ontario. Explore local events and ways to help."
+      />
+      <meta name="twitter:card" content="summary" />
+      <meta name="twitter:title" content="Community Events and Youth Support | Arnprior Optimist Club" />
+      <meta
+         name="twitter:description"
+         content="The Arnprior Optimist Club brings volunteers together to support children and families in Arnprior, Ontario. Explore local events and ways to help."
+      />
+      <link rel="icon" type="image/png" href="/assets/images/logos/arnprior-logo.png" />
+      <script type="application/ld+json">
+         {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Arnprior Optimist Club",
+            "foundingDate": "1961-06-12",
+            "areaServed": {
+               "@type": "Place",
+               "name": "Arnprior, Ontario, Canada"
+            },
+            "email": "arnprior.optimist.club@gmail.com",
+            "sameAs": [
+               "https://www.facebook.com/ArnpriorOptimist/"
+            ]
+         }
+      </script>
       <link rel="stylesheet" href="css/style.css" />
       <link rel="stylesheet" href="css/home.css" />
    </head>
    <body>
+      <a class="skip-link" href="#main-content">Skip to main content</a>
       <!-- NavBar -->
 
       <header class="site-header">
@@ -32,14 +64,14 @@
                   <p>Menu</p>
                </div>
                <ul class="nav-links">
-                  <li><a href="index.html">Home</a></li>
+                  <li><a href="index.html" aria-current="page">Home</a></li>
                   <li><a href="/pages/about.html">About Us</a></li>
                   <li><a href="/pages/fundraisers.html">Fundraisers</a></li>
                   <li><a href="/pages/events.html">Events</a></li>
                   <li><a href="/pages/contact.html">Contact</a></li>
 
                   <li class="mobile-only">
-                     <a href="get-involved.html">Get Involved</a>
+                     <a href="/pages/get-involved.html">Get Involved</a>
                   </li>
 
                   <li class="mobile-only">
@@ -74,9 +106,9 @@
                      />
                   </svg>
                </a>
-               <a href="donate.html" class="btn btn-khaki">Donate </a>
+               <a href="/pages/donate.html" class="btn btn-khaki">Donate </a>
 
-               <a href="get-involved.html" class="btn btn-primary header-join">
+               <a href="/pages/get-involved.html" class="btn btn-primary header-join">
                   Get Involved
                </a>
                <button
@@ -96,14 +128,14 @@
          </div>
       </header>
 
-      <main>
+      <main id="main-content" tabindex="-1">
          <!-- Hero -->
          <section class="hero-section">
             <div class="container hero-container">
                <div class="hero-image">
                   <img
                      src="/assets/images/optomist Facebook/canada-day.jpg"
-                     alt="Kids playing in robert simpson park"
+                     alt="Kids playing in Robert Simpson Park"
                   />
                </div>
 
@@ -121,9 +153,9 @@
                   </p>
 
                   <div class="section-buttons">
-                     <a href="#" class="btn btn-khaki">Discover What We Do </a>
+                     <a href="/pages/about.html" class="btn btn-khaki">Discover What We Do </a>
 
-                     <a href="#" class="btn btn-primary">Get Involved</a>
+                     <a href="/pages/get-involved.html" class="btn btn-primary">Get Involved</a>
                   </div>
                </div>
             </div>
@@ -144,10 +176,10 @@
                      Through community events, fundraising initiatives, and
                      local partnerships, we bring people together to create
                      positive experiences and opportunities for young people
-                     through Arnprior and the surrounding area.
+                     throughout Arnprior and the surrounding area.
                   </p>
                   <div class="section-buttons">
-                     <a href="#" class="btn btn-khaki">Learn More About Us</a>
+                     <a href="/pages/about.html" class="btn btn-khaki">Learn More About Us</a>
                   </div>
                </div>
             </div>
@@ -163,7 +195,7 @@
                   <article class="event-card" hidden>
                      <img
                         src="/assets/images/optomist Facebook/hockey-float.jpg"
-                        alt="Arnprior optimist float for winter carnival"
+                        alt="Arnprior Optimist float for Winter Carnival"
                      />
                      <div class="event-card-content">
                         <h3>Winter Carnival</h3>
@@ -174,7 +206,7 @@
                   <article class="event-card" hidden>
                      <img
                         src="/assets/images/optomist Facebook/xmas-parade.jpg"
-                        alt="Arnprior Optimist christmas parade float"
+                        alt="Arnprior Optimist Christmas parade float"
                      />
                      <div class="event-card-content">
                         <h3>Santa Claus Parade</h3>
@@ -243,7 +275,7 @@
                         we'd love to hear from you.
                      </p>
                      <div class="get-involved-action">
-                        <a href="#" class="btn btn-primary"
+                        <a href="/pages/get-involved.html" class="btn btn-primary"
                            >Become an Optimist</a
                         >
                      </div>
@@ -260,13 +292,13 @@
                <div class="footer-brand">
                   <div class="footer-brand-heading">
                      <span class="vertical-accent" aria-hidden="true"></span>
-                     <h4 class="logo-text">Arnprior <br />Optimist Club</h4>
+                     <p class="logo-text">Arnprior <br />Optimist Club</p>
                   </div>
                   <p class="footer-location">Arnprior, Ontario</p>
                </div>
-               <div class="footer-navigation">
+               <div class="footer-navigation" role="navigation" aria-label="Footer">
                   <ul class="nav-links">
-                     <li><a href="/index.html">Home</a></li>
+                     <li><a href="/index.html" aria-current="page">Home</a></li>
                      <li><a href="/pages/about.html">About Us</a></li>
                      <li>
                         <a href="/pages/fundraisers.html">Our Fundraisers</a>

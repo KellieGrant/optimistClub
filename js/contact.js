@@ -11,7 +11,8 @@ contactForm.addEventListener('submit', async event => {
    if (submitButton.disabled) return;
    submitButton.disabled = true;
    submitButton.textContent = 'Sending...';
-   formStatus.hidden = true;
+   formStatus.className = 'form-status';
+   formStatus.textContent = 'Sending...';
 
    const formData = new FormData(contactForm);
 
@@ -27,14 +28,12 @@ contactForm.addEventListener('submit', async event => {
       if (response.ok) {
          formStatus.textContent =
             'Thank you for reaching out! Your message has been sent successfully.';
-         formStatus.hidden = false;
          formStatus.className = 'form-status success';
 
          contactForm.reset();
       } else {
          formStatus.textContent =
             'Unable to send your message. Please try again.';
-         formStatus.hidden = false;
          formStatus.className = 'form-status error';
       }
    } catch (error) {
@@ -42,7 +41,6 @@ contactForm.addEventListener('submit', async event => {
 
       formStatus.textContent =
          'Unable to connect. Please check your internet connection and try again.';
-      formStatus.hidden = false;
       formStatus.className = 'form-status error';
    } finally {
       submitButton.disabled = false;

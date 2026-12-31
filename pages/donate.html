@@ -1,17 +1,33 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-CA">
    <head>
       <meta charset="UTF-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <title>Donate | Arnprior Optimist Club</title>
       <meta
          name="description"
-         content="description of this website will go here"
+         content="Help support community events and opportunities for children and youth in Arnprior, Ontario. Contact the Arnprior Optimist Club to learn how to donate."
       />
+      <meta property="og:type" content="website" />
+      <meta property="og:locale" content="en_CA" />
+      <meta property="og:site_name" content="Arnprior Optimist Club" />
+      <meta property="og:title" content="Donate | Arnprior Optimist Club" />
+      <meta
+         property="og:description"
+         content="Help support community events and opportunities for children and youth in Arnprior, Ontario. Contact the Arnprior Optimist Club to learn how to donate."
+      />
+      <meta name="twitter:card" content="summary" />
+      <meta name="twitter:title" content="Donate | Arnprior Optimist Club" />
+      <meta
+         name="twitter:description"
+         content="Help support community events and opportunities for children and youth in Arnprior, Ontario. Contact the Arnprior Optimist Club to learn how to donate."
+      />
+      <link rel="icon" type="image/png" href="/assets/images/logos/arnprior-logo.png" />
       <link rel="stylesheet" href="/css/style.css" />
       <link rel="stylesheet" href="/css/donate.css" />
    </head>
    <body>
+      <a class="skip-link" href="#main-content">Skip to main content</a>
       <!-- NavBar -->
 
       <header class="site-header">
@@ -74,7 +90,7 @@
                      />
                   </svg>
                </a>
-               <a href="donate.html" class="btn btn-khaki">Donate </a>
+               <a href="donate.html" aria-current="page" class="btn btn-khaki">Donate </a>
 
                <a href="get-involved.html" class="btn btn-primary header-join">
                   Get Involved
@@ -96,7 +112,7 @@
          </div>
       </header>
 
-      <main>
+      <main id="main-content" tabindex="-1">
          <!-- Donate Intro Section -->
          <section class="section donate-intro-section">
             <div class="container donate-intro-container">
@@ -120,7 +136,7 @@
                      <h3>Make a Donation</h3>
                      <!-- TODO Replace with appropriate donation paragraph and link to how they can donate -->
                      <p>
-                        Online donation details are beinng confirmed. Contact
+                        Online donation details are being confirmed. Contact
                         the club to ask how you can give.
                      </p>
                      <a class="btn btn-primary" href="/pages/contact.html"
@@ -144,11 +160,11 @@
                <div class="footer-brand">
                   <div class="footer-brand-heading">
                      <span class="vertical-accent" aria-hidden="true"></span>
-                     <h4 class="logo-text">Arnprior <br />Optimist Club</h4>
+                     <p class="logo-text">Arnprior <br />Optimist Club</p>
                   </div>
                   <p class="footer-location">Arnprior, Ontario</p>
                </div>
-               <div class="footer-navigation">
+               <div class="footer-navigation" role="navigation" aria-label="Footer">
                   <ul class="nav-links">
                      <li><a href="/index.html">Home</a></li>
                      <li><a href="/pages/about.html">About Us</a></li>
@@ -157,7 +173,7 @@
                      </li>
                      <li><a href="/pages/events.html">Events</a></li>
                      <li><a href="/pages/contact.html">Contact</a></li>
-                     <li><a href="/pages/donate.html">Donate</a></li>
+                     <li><a href="/pages/donate.html" aria-current="page">Donate</a></li>
                      <li>
                         <a href="/pages/get-involved.html">Get Involved</a>
                      </li>

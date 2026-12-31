@@ -366,6 +366,10 @@ small {
    color: #cbd5e1;
 }
 
+.footer-social-text {
+   display: none;
+}
+
 /* ========================================
    Forms
 ======================================== */
@@ -611,6 +615,86 @@ small {
 
    .header-actions {
       flex-shrink: 0;
+   }
+
+   .footer-container {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+   }
+
+   .footer-content {
+      display: contents;
+      gap: 16px;
+   }
+
+   .footer-navigation {
+      gap: 16px;
+   }
+
+   .footer-navigation .nav-links {
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 8px 12px;
+   }
+
+   .footer-navigation .nav-links a {
+      font-size: 0.875rem;
+      font-weight: 400;
+   }
+
+   .footer-navigation .social-link svg {
+      display: none;
+   }
+
+   .footer-social-text {
+      display: inline;
+      font-size: 1rem;
+      font-weight: 700;
+   }
+
+   .footer-navigation .social-link {
+      color: var(--color-khaki);
+      padding: 0;
+      text-decoration: none;
+   }
+
+   .footer-navigation .nav-links li:not(last-child)::after {
+      content: '.';
+      margin-left: 12px;
+      color: var(--color-white);
+   }
+
+   .footer-brand-heading .vertical-accent {
+      display: none;
+   }
+
+   .footer-brand-heading .logo-text {
+      color: var(--color-khaki);
+      font-size: 1.25rem;
+   }
+
+   .footer-brand-heading br {
+      display: none;
+   }
+
+   .footer-location {
+      font-size: 1rem;
+      color: var(--color-white);
+      margin-top: 12px;
+   }
+
+   .footer-logo {
+      order: 2;
+   }
+
+   .footer-bottom {
+      border-color: var(--color-gold);
+      margin-top: 20px;
+      padding-top: 16px;
+      color: var(--color-white);
+      order: 1;
+      margin-top: 4px;
    }
 }
 

@@ -117,7 +117,11 @@
                <span class="horizontal-accent-bar" aria-hidden="true"></span>
                <h2>We'd Love to Hear From You</h2>
                <div class="contact-content">
-                  <form class="contact-form">
+                  <form
+                     class="contact-form"
+                     action="https://formspree.io/f/mrpkdaen"
+                     method="post"
+                  >
                      <div class="form-group">
                         <label for="name">Name</label>
                         <input
@@ -178,6 +182,7 @@
                      <button class="btn btn-primary" type="submit">
                         Send Message
                      </button>
+                     <p class="form-status" role="status" hidden></p>
                   </form>
                   <div class="contact-info">
                      <h3>Email Us</h3>
@@ -257,5 +262,6 @@
       </footer>
 
       <script src="/js/main.js"></script>
+      <script src="/js/contact.js"></script>
    </body>
 </html>

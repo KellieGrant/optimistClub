@@ -20,12 +20,12 @@ const url = `${baseUrl}?${params}`;
 // 3. Event Image Mapping
 
 const eventImages = {
-   'winter carnival': '/assets/images/optomist Facebook/hockey-float.jpg',
-   'santa claus parade': '/assets/images/optomist Facebook/xmas-parade.jpg',
-   'christmas tree sale': '/assets/images/optomist Facebook/xmasTreeSale.jpg',
+   'winter carnival': 'assets/images/optomist Facebook/hockey-float.jpg',
+   'santa claus parade': 'assets/images/optomist Facebook/xmas-parade.jpg',
+   'christmas tree sale': 'assets/images/optomist Facebook/xmasTreeSale.jpg',
 };
 
-const defaultImage = '/assets/images/fundraisers/placeholder.png';
+const defaultImage = 'assets/images/fundraisers/placeholder.png';
 
 // 4. Event Date Formatting
 
